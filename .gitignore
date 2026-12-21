@@ -1,0 +1,5 @@
+telemetry_summary.json
+local_workflow_legend.json
+__pycache__/
+*.pyc
+.DS_Store
