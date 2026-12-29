@@ -66,6 +66,12 @@ python3 inference_waste_probe.py /path/to/logs.jsonl.gz \
   --out telemetry_summary.json
 ```
 
+## Worked Example Report (Synthetic Logs)
+
+- Input fixture (11 synthetic records across 5 workflows): [`examples/worked_example_logs.jsonl`](./examples/worked_example_logs.jsonl)
+- Share-safe HMAC JSON output: [`examples/sample_report.json`](./examples/sample_report.json)
+- Human-readable breakdown (prefix shift vs. TTL expiry vs. cross-model switch + limits): [`examples/sample_report.md`](./examples/sample_report.md)
+
 ## Privacy & Safety Guarantees
 
 - **Zero network calls**: stdlib only (`argparse`, `gzip`, `hashlib`, `heapq`, `hmac`, `io`, `json`, `re`, `secrets`). Read the single file before running it.

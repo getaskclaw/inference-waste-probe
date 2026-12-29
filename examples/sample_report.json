@@ -1,0 +1,346 @@
+{
+  "schema": "inference_waste_probe.v3.2",
+  "version": "3.2.1",
+  "privacy_guarantee": "zero_raw_prompts_ephemeral_hmac_workflows_aggregate_telemetry_only",
+  "measurement_methodology": {
+    "reuse_unit": "serialized_utf8_bytes",
+    "byte_ratio_used_for_opportunity_upper_bound": true,
+    "cache_hit_observed_from_payload_matching": false,
+    "provider_reported_cache_field": "reported_cache_hit_pct",
+    "ttl_window_seconds": 300.0,
+    "ttl_source": "default_5m_user_assumption",
+    "max_inspect_bytes": 524288,
+    "truncated_tail_included_in_denominator": true,
+    "min_shifted_prefix_run_bytes": 512,
+    "min_cache_tokens_gate": "1024_default_4096_opus45_haiku45",
+    "opportunity_upper_bound_caveat": "Gross cache-read rate delta upper bound using serialized UTF-8 byte overlap; excludes initial cache-write premium, BPE tokenizer variance, and stateful server-side cache APIs.",
+    "high_in_low_out_denominator": "requests_valid",
+    "pricing_source": "built_in_illustrative_2026_q4",
+    "pricing_caveat": "Built-in anchors are illustrative USD estimates and do not model regional Bedrock/Vertex/Azure tiers or enterprise discounts."
+  },
+  "disclosure_manifest": {
+    "redacted": [
+      "raw_prompts_and_completions",
+      "base64_blobs_and_images",
+      "aws_gcp_account_and_project_ids",
+      "custom_model_and_finetune_org_names",
+      "plaintext_workflow_names_unless_unsafe_flag_set"
+    ],
+    "included_aggregates": [
+      "whitelisted_foundation_model_names",
+      "per_workflow_request_and_error_counts",
+      "token_quantiles_payload_byte_reuse_and_illustrative_usd"
+    ]
+  },
+  "workflow_naming": "ephemeral_hmac_sha256",
+  "records_parsed": 11,
+  "records_without_timestamp": 0,
+  "malformed_lines_skipped": 0,
+  "malformed_reasons": {},
+  "non_generation_skipped": 0,
+  "workflow_overflow_merged": 0,
+  "global_hash_caps": {
+    "eviction_policy": "lru",
+    "prefixes_used": 60,
+    "prefixes_max": 250000,
+    "prefixes_evicted": 0,
+    "chunks_used": 60,
+    "chunks_max": 400000,
+    "chunks_evicted": 0
+  },
+  "formats_detected": {
+    "bedrock": 1,
+    "openai_or_anthropic": 10
+  },
+  "timestamp_ordering": "ascending",
+  "out_of_order_ratio_pct": 0.0,
+  "reorder_buffer_size": 4096,
+  "reordered_into_causal_order": false,
+  "ordering_safe": true,
+  "out_of_order_workflows": 0,
+  "window_source": "suppressed_lt_24h",
+  "monthly_extrapolation_confidence": "suppressed_lt_24h",
+  "observed_window_days": 0.02,
+  "sample_window_days": 0.02,
+  "total_unpriced_tokens_pct": 0.0,
+  "sample_total_spend_usd": 0.2337,
+  "est_shifted_prefix_opportunity_usd_upper_bound": 0.0185,
+  "est_model_switch_opportunity_usd_upper_bound": 0.054,
+  "est_total_monthly_spend_usd": null,
+  "workflows": {
+    "wf_a343b7d6c10b": {
+      "workflow_confidence": "explicit_id",
+      "ordering_safe": true,
+      "metrics_confidence": "exact_within_budget",
+      "ttl_suppressed_reason": null,
+      "requests_total": 2,
+      "requests_valid": 2,
+      "warm_requests": 1,
+      "models_seen": [
+        "claude-3-5-sonnet",
+        "claude-opus-4-5"
+      ],
+      "models_overflow": false,
+      "input_tokens_p50_p90_max": [
+        12000,
+        12000,
+        12000
+      ],
+      "output_tokens_p50_p90_max": [
+        220,
+        310,
+        310
+      ],
+      "reported_cache_hit_pct": null,
+      "provider_cache_field_seen": false,
+      "warm_exact_prefix_bytes_pct": 0.0,
+      "warm_prev_req_prefix_bytes_pct": 0.0,
+      "warm_exact_prefix_ttl_bytes_pct": 0.0,
+      "warm_cross_model_prefix_bust_bytes_pct": 100.0,
+      "warm_cross_model_prefix_bust_ttl_bytes_pct": 100.0,
+      "warm_shifted_prefix_gap_bytes_pct": 0.0,
+      "warm_shifted_prefix_ttl_gap_bytes_pct": 0.0,
+      "warm_unordered_chunk_overlap_bytes_pct": 100.0,
+      "warm_unordered_chunk_overlap_ttl_bytes_pct": 100.0,
+      "prefix_divergence_hist": {
+        "model_switch": 1
+      },
+      "thoughts_tokens_share_pct": 0.0,
+      "tiny_output_valid_share_pct": 0.0,
+      "high_in_low_out_flagship_requests": 0,
+      "high_in_low_out_flagship_pct": 0.0,
+      "zero_token_errors": 0,
+      "billed_errors": 0,
+      "unpriced_requests": 0,
+      "unpriced_tokens_pct": 0.0,
+      "pricing_sources": [
+        "built_in_illustrative"
+      ],
+      "blob_folded_count": 0,
+      "truncated_payload_reqs": 0,
+      "hash_lru_evicted": false,
+      "sample_spend_usd": 0.1071,
+      "est_shifted_prefix_opportunity_usd_upper_bound": 0.0,
+      "est_model_switch_opportunity_usd_upper_bound": 0.054,
+      "est_monthly_spend_usd": null
+    },
+    "wf_b25ae13921bc": {
+      "workflow_confidence": "explicit_id",
+      "ordering_safe": true,
+      "metrics_confidence": "exact_within_budget",
+      "ttl_suppressed_reason": null,
+      "requests_total": 3,
+      "requests_valid": 3,
+      "warm_requests": 2,
+      "models_seen": [
+        "claude-3-5-sonnet"
+      ],
+      "models_overflow": false,
+      "input_tokens_p50_p90_max": [
+        5110,
+        5120,
+        5120
+      ],
+      "output_tokens_p50_p90_max": [
+        120,
+        135,
+        135
+      ],
+      "reported_cache_hit_pct": null,
+      "provider_cache_field_seen": false,
+      "warm_exact_prefix_bytes_pct": 0.0,
+      "warm_prev_req_prefix_bytes_pct": 0.0,
+      "warm_exact_prefix_ttl_bytes_pct": 0.0,
+      "warm_cross_model_prefix_bust_bytes_pct": 0.0,
+      "warm_cross_model_prefix_bust_ttl_bytes_pct": 0.0,
+      "warm_shifted_prefix_gap_bytes_pct": 67.1,
+      "warm_shifted_prefix_ttl_gap_bytes_pct": 67.1,
+      "warm_unordered_chunk_overlap_bytes_pct": 67.1,
+      "warm_unordered_chunk_overlap_ttl_bytes_pct": 67.1,
+      "prefix_divergence_hist": {
+        "at_chunk_0": 2
+      },
+      "thoughts_tokens_share_pct": 0.0,
+      "tiny_output_valid_share_pct": 0.0,
+      "high_in_low_out_flagship_requests": 3,
+      "high_in_low_out_flagship_pct": 100.0,
+      "zero_token_errors": 0,
+      "billed_errors": 0,
+      "unpriced_requests": 0,
+      "unpriced_tokens_pct": 0.0,
+      "pricing_sources": [
+        "built_in_illustrative"
+      ],
+      "blob_folded_count": 0,
+      "truncated_payload_reqs": 0,
+      "hash_lru_evicted": false,
+      "sample_spend_usd": 0.0515,
+      "est_shifted_prefix_opportunity_usd_upper_bound": 0.0185,
+      "est_model_switch_opportunity_usd_upper_bound": 0.0,
+      "est_monthly_spend_usd": null
+    },
+    "wf_7f0efede118e": {
+      "workflow_confidence": "explicit_id",
+      "ordering_safe": true,
+      "metrics_confidence": "exact_within_budget",
+      "ttl_suppressed_reason": null,
+      "requests_total": 3,
+      "requests_valid": 3,
+      "warm_requests": 2,
+      "models_seen": [
+        "claude-3-5-sonnet"
+      ],
+      "models_overflow": false,
+      "input_tokens_p50_p90_max": [
+        4210,
+        4225,
+        4225
+      ],
+      "output_tokens_p50_p90_max": [
+        180,
+        190,
+        190
+      ],
+      "reported_cache_hit_pct": null,
+      "provider_cache_field_seen": false,
+      "warm_exact_prefix_bytes_pct": 91.9,
+      "warm_prev_req_prefix_bytes_pct": 91.9,
+      "warm_exact_prefix_ttl_bytes_pct": 91.9,
+      "warm_cross_model_prefix_bust_bytes_pct": 0.0,
+      "warm_cross_model_prefix_bust_ttl_bytes_pct": 0.0,
+      "warm_shifted_prefix_gap_bytes_pct": 0.0,
+      "warm_shifted_prefix_ttl_gap_bytes_pct": 0.0,
+      "warm_unordered_chunk_overlap_bytes_pct": 91.9,
+      "warm_unordered_chunk_overlap_ttl_bytes_pct": 91.9,
+      "prefix_divergence_hist": {
+        "at_chunk_3_plus": 2
+      },
+      "thoughts_tokens_share_pct": 0.0,
+      "tiny_output_valid_share_pct": 0.0,
+      "high_in_low_out_flagship_requests": 0,
+      "high_in_low_out_flagship_pct": 0.0,
+      "zero_token_errors": 0,
+      "billed_errors": 0,
+      "unpriced_requests": 0,
+      "unpriced_tokens_pct": 0.0,
+      "pricing_sources": [
+        "built_in_illustrative"
+      ],
+      "blob_folded_count": 0,
+      "truncated_payload_reqs": 0,
+      "hash_lru_evicted": false,
+      "sample_spend_usd": 0.0459,
+      "est_shifted_prefix_opportunity_usd_upper_bound": 0.0,
+      "est_model_switch_opportunity_usd_upper_bound": 0.0,
+      "est_monthly_spend_usd": null
+    },
+    "wf_869111181ec2": {
+      "workflow_confidence": "explicit_id",
+      "ordering_safe": true,
+      "metrics_confidence": "exact_within_budget",
+      "ttl_suppressed_reason": null,
+      "requests_total": 2,
+      "requests_valid": 2,
+      "warm_requests": 1,
+      "models_seen": [
+        "claude-3-5-sonnet"
+      ],
+      "models_overflow": false,
+      "input_tokens_p50_p90_max": [
+        2400,
+        2410,
+        2410
+      ],
+      "output_tokens_p50_p90_max": [
+        180,
+        190,
+        190
+      ],
+      "reported_cache_hit_pct": null,
+      "provider_cache_field_seen": false,
+      "warm_exact_prefix_bytes_pct": 98.2,
+      "warm_prev_req_prefix_bytes_pct": 98.2,
+      "warm_exact_prefix_ttl_bytes_pct": 0.0,
+      "warm_cross_model_prefix_bust_bytes_pct": 0.0,
+      "warm_cross_model_prefix_bust_ttl_bytes_pct": 0.0,
+      "warm_shifted_prefix_gap_bytes_pct": 0.0,
+      "warm_shifted_prefix_ttl_gap_bytes_pct": 0.0,
+      "warm_unordered_chunk_overlap_bytes_pct": 98.2,
+      "warm_unordered_chunk_overlap_ttl_bytes_pct": 0.0,
+      "prefix_divergence_hist": {
+        "at_chunk_3_plus": 1
+      },
+      "thoughts_tokens_share_pct": 0.0,
+      "tiny_output_valid_share_pct": 0.0,
+      "high_in_low_out_flagship_requests": 0,
+      "high_in_low_out_flagship_pct": 0.0,
+      "zero_token_errors": 0,
+      "billed_errors": 0,
+      "unpriced_requests": 0,
+      "unpriced_tokens_pct": 0.0,
+      "pricing_sources": [
+        "built_in_illustrative"
+      ],
+      "blob_folded_count": 0,
+      "truncated_payload_reqs": 0,
+      "hash_lru_evicted": false,
+      "sample_spend_usd": 0.02,
+      "est_shifted_prefix_opportunity_usd_upper_bound": 0.0,
+      "est_model_switch_opportunity_usd_upper_bound": 0.0,
+      "est_monthly_spend_usd": null
+    },
+    "wf_bc0578bc2f4c": {
+      "workflow_confidence": "explicit_id",
+      "ordering_safe": true,
+      "metrics_confidence": "exact_within_budget",
+      "ttl_suppressed_reason": null,
+      "requests_total": 1,
+      "requests_valid": 1,
+      "warm_requests": 0,
+      "models_seen": [
+        "bedrock:claude-3-5-sonnet"
+      ],
+      "models_overflow": false,
+      "input_tokens_p50_p90_max": [
+        2600,
+        2600,
+        2600
+      ],
+      "output_tokens_p50_p90_max": [
+        95,
+        95,
+        95
+      ],
+      "reported_cache_hit_pct": 0.0,
+      "provider_cache_field_seen": true,
+      "warm_exact_prefix_bytes_pct": null,
+      "warm_prev_req_prefix_bytes_pct": null,
+      "warm_exact_prefix_ttl_bytes_pct": null,
+      "warm_cross_model_prefix_bust_bytes_pct": null,
+      "warm_cross_model_prefix_bust_ttl_bytes_pct": null,
+      "warm_shifted_prefix_gap_bytes_pct": null,
+      "warm_shifted_prefix_ttl_gap_bytes_pct": null,
+      "warm_unordered_chunk_overlap_bytes_pct": null,
+      "warm_unordered_chunk_overlap_ttl_bytes_pct": null,
+      "prefix_divergence_hist": {},
+      "thoughts_tokens_share_pct": 0.0,
+      "tiny_output_valid_share_pct": 0.0,
+      "high_in_low_out_flagship_requests": 1,
+      "high_in_low_out_flagship_pct": 100.0,
+      "zero_token_errors": 0,
+      "billed_errors": 0,
+      "unpriced_requests": 0,
+      "unpriced_tokens_pct": 0.0,
+      "pricing_sources": [
+        "built_in_illustrative"
+      ],
+      "blob_folded_count": 0,
+      "truncated_payload_reqs": 0,
+      "hash_lru_evicted": false,
+      "sample_spend_usd": 0.0092,
+      "est_shifted_prefix_opportunity_usd_upper_bound": null,
+      "est_model_switch_opportunity_usd_upper_bound": null,
+      "est_monthly_spend_usd": null
+    }
+  }
+}
